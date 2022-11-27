@@ -2,4 +2,6 @@ Welcome to the [insert name here] wiki!
 
 # [placeholder] Proposal
 
-+ [MVP list](mvp-list)
++ [MVP List](mvp-list)
++ [Schema](schema)
++ [Sample State](sample-state)
