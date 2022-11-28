@@ -64,7 +64,6 @@
 | `description`     | string    | not null              |
 | `year`            | integer   | not null              |
 | `parental_rating` | string    | not null              |
-| `runtime`         | integer   | not null              |
 | `created_at`      | datetime  | not null              |
 | `updated_at`      | datetime  | not null              |
 
