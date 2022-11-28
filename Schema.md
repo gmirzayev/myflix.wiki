@@ -40,7 +40,6 @@
 | `updated_at`  | datetime  | not null                       |
 
 * belongs to `profile`
-* belongs to `content`
 * `profile_id` references `profiles` table
 * `content_id` references `content` table
 
@@ -54,7 +53,6 @@
 | `updated_at`  | datetime  | not null                       |
 
 * belongs to `profile`
-* belongs to `content`
 * `profile_id` references `profiles` table
 * `content_id` references `content` table
 
