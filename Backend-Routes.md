@@ -1,1 +1,36 @@
-test
+## HTML
+*`GET /` - `StaticPagesController#root`
+
+## API Endpoints
+`users`
+`GET /api/users/:id` - returns info for user account
+`POST /api/users` - create new user account
+`PATCH /api/users/:id` - edit user account info
+
+`session`
+POST /api/session - sign in
+DELETE /api/session - sign out
+
+`profiles`
+`GET /api/users/:id/profiles` - returns all profiles belonging to user
+`GET /api/users/:id/profile/:id` - returns info for profile
+`POST /api/users/:id/profiles` - create a new profile
+`PATCH /api/users/:id/profile/:id` - update profile
+`DELETE /api/users/:id/profile/:id` - delete profile
+
+`content`
+`GET /api/contents` - returns all content
+`GET /api/content/:id` - returns specific content
+
+`video`
+`GET /api/content/:id/videos` - returns all videos of content
+`GET /api/content/:id/video/:id` - returns specific video of content
+
+`likes`
+`POST /api/likes` - create a like on content by passing in profile_id and content_id
+`DELETE /api/likes/:id` - delete a like on content
+
+`list`
+`GET /api/profiles/:id/lists` - return list for profile
+`POST /api/profiles/:id/lists` - add content to list
+`DELETE /api/profiles/:id/lists/:id` - delete content from list
