@@ -12,9 +12,9 @@
 
 `session`
 <br>
-POST /api/session - sign in
+`POST /api/session` - sign in
 <br>
-DELETE /api/session - sign out
+`DELETE /api/session` - sign out
 
 `profiles`
 <br>
