@@ -3,6 +3,7 @@
 
 ## API Endpoints
 `users`
+<br>
 `GET /api/users/:id` - returns info for user account
 `POST /api/users` - create new user account
 `PATCH /api/users/:id` - edit user account info
