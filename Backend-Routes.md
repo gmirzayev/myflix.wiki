@@ -11,25 +11,19 @@
 `session`
 <br>
 * `POST /api/session` - sign in
-<br>
 * `DELETE /api/session` - sign out
 
 `profiles`
 <br>
 * `GET /api/users/:id/profiles` - returns all profiles belonging to user
-<br>
 * `GET /api/users/:id/profile/:id` - returns info for profile
-<br>
 * `POST /api/users/:id/profiles` - create a new profile
-<br>
 * `PATCH /api/users/:id/profile/:id` - update profile
-<br>
 * `DELETE /api/users/:id/profile/:id` - delete profile
 
 `content`
 <br>
 * `GET /api/contents` - returns all content
-<br>
 * `GET /api/content/:id` - returns specific content
 
 `video`
