@@ -29,19 +29,15 @@
 `video`
 <br>
 * `GET /api/content/:id/videos` - returns all videos of content
-<br>
 * `GET /api/content/:id/video/:id` - returns specific video of content
 
 `likes`
 <br>
 * `POST /api/likes` - create a like on content by passing in profile_id and content_id
-<br>
 * `DELETE /api/likes/:id` - delete a like on content
 
 `list`
 <br>
 * `GET /api/profiles/:id/lists` - return list for profile
-<br>
 * `POST /api/profiles/:id/lists` - add content to list
-<br>
 * `DELETE /api/profiles/:id/lists/:id` - delete content from list
