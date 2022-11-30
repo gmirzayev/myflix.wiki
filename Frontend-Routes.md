@@ -1,2 +1,14 @@
 * `/`
   * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/user/:id/profile`
+ * `ProfileShow`
+* `/content`
+  * `ContentIndex`
+* `/content/:id/video`
+  * `VideoShow`
+* `/profile/:id/list`
+  * `ListIndex`
