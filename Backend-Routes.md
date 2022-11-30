@@ -5,9 +5,7 @@
 `users`
 <br>
 * `GET /api/users/:id` - returns info for user account
-<br>
 * `POST /api/users` - create new user account
-<br>
 * `PATCH /api/users/:id` - edit user account info
 
 `session`
