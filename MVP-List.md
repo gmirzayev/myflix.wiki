@@ -1,3 +1,5 @@
+[Insert name here] is a fullstack clone of the popular streaming service Netflix. A user can create separate profiles that all have unique recommendations and saved content. Users can view movies and shows and filter by genre.
+
 ### 1. Hosting on Render
 
 ### 2. User authentication
