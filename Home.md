@@ -1,6 +1,6 @@
 Welcome to the [insert name here] wiki!
 
-* [Placeholder for live site]
+## * [Placeholder for live site]
 
 # [placeholder] Proposal
 
