@@ -2,7 +2,7 @@
 
 * [Placeholder for live site]
 
-# [placeholder] Proposal
+## [placeholder] Proposal
 
 + [MVP List](mvp-list)
 + [Schema](schema)
