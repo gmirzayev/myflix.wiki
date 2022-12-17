@@ -1,8 +1,8 @@
-## Welcome to the [insert name here] wiki!
+## Welcome to the Myflix wiki!
 
-* [Placeholder for live site]
+* <a href="https://myflix.onrender.com/">Live site</a>
 
-## [placeholder] Proposal
+## Myflix Proposal
 
 + [MVP List](mvp-list)
 + [Schema](schema)
