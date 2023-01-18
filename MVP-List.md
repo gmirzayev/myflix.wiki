@@ -1,4 +1,4 @@
-[Insert name here] is a fullstack clone of the popular streaming service Netflix. A user can create separate profiles that all have unique recommendations and saved content. Users can view movies and shows and filter by genre.
+[myflix](http://myflix.onrender.com/) is a full stack clone of the popular streaming service Netflix. A user can create separate profiles that all have unique recommendations and saved content. Users can view movies and shows and filter by genre.
 
 ### 1. Hosting on Render (0.5 days)
 
@@ -21,9 +21,8 @@
 * Content can be played in a full screen video player.
 * Content can be paused and scrolled through.
 
-### 6. Rating(likes, dislikes) (1 day)
-* Users can like, dislike, or love movies/shows.
-* All 3 options can be toggled back and forth. 
+### 6. Rating(likes) (1 day)
+* Users can like movies and shows.
 
 ### 7. Production README (0.5 days)
 
